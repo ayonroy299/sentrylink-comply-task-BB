@@ -1,0 +1,28 @@
+{
+  "name": "sentrylink-comply-backend",
+  "version": "1.0.0",
+  "description": "SentryLink Comply Phase A - Backend API (Task BB)",
+  "type": "module",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node server/index.js"
+  },
+  "keywords": [
+    "sentrylink",
+    "comply",
+    "backend",
+    "api",
+    "sqlite",
+    "express"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "better-sqlite3": "^11.9.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^5.2.1",
+    "uuid": "^11.0.6"
+  }
+}
